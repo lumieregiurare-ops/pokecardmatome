@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:44:27.821Z",
+  "updatedAt": "2026-12-12T16:06:34.987Z",
   "site": {
     "title": "ポケカ速報",
     "tagline": "ポケモンカードの抽選・予約・新弾・再販・大会のニュースを、あちこちから集めてまとめています。",
@@ -7,33 +7,33 @@
     "gaId": "",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 55,
-  "todayCount": 10,
+  "total": 45,
+  "todayCount": 0,
   "categories": [
     {
       "id": "lottery",
       "label": "抽選・予約",
-      "count": 6
+      "count": 4
     },
     {
       "id": "restock",
       "label": "再販・入荷",
-      "count": 4
+      "count": 3
     },
     {
       "id": "release",
       "label": "新弾・新商品",
-      "count": 10
+      "count": 7
     },
     {
       "id": "reveal",
       "label": "新カード",
-      "count": 11
+      "count": 9
     },
     {
       "id": "event",
       "label": "大会・イベント",
-      "count": 13
+      "count": 6
     },
     {
       "id": "promo",
@@ -43,7 +43,7 @@
     {
       "id": "market",
       "label": "相場・買取",
-      "count": 1
+      "count": 4
     },
     {
       "id": "deck",
@@ -63,14 +63,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 15
+      "count": 14
     }
   ],
   "series": [
     {
       "id": "tcg",
       "label": "ポケカ",
-      "count": 42
+      "count": 32
     },
     {
       "id": "pocket",
@@ -137,9 +137,9 @@
     {
       "name": "ハドウシーカー",
       "slug": "p1ag8j45",
-      "count": 92,
+      "count": 91,
       "release": "2026-11-27",
-      "latestAt": "2026-12-11T21:21:22.000Z"
+      "latestAt": "2026-12-12T08:19:47.000Z"
     },
     {
       "name": "デュアルフュージョン",
@@ -151,14 +151,14 @@
     {
       "name": "30th CELEBRATION",
       "slug": "30th-celebration",
-      "count": 35,
+      "count": 34,
       "release": "2026-10-16",
-      "latestAt": "2026-12-11T06:24:52.000Z"
+      "latestAt": "2026-12-12T09:14:15.000Z"
     },
     {
       "name": "ストームエメラルダ",
       "slug": "pt1yqkt",
-      "count": 22,
+      "count": 21,
       "release": "",
       "latestAt": "2026-12-11T04:46:56.000Z"
     },
@@ -167,12 +167,12 @@
       "slug": "pwm8eoj",
       "count": 17,
       "release": "2026-12-16",
-      "latestAt": "2026-12-11T19:41:10.000Z"
+      "latestAt": "2026-12-12T11:47:27.000Z"
     },
     {
       "name": "MEGAドリームex",
       "slug": "p1uoszv9",
-      "count": 5,
+      "count": 4,
       "release": "",
       "latestAt": "2026-12-10T08:10:46.000Z"
     },
@@ -184,11 +184,25 @@
       "latestAt": "2026-12-07T02:51:36.000Z"
     },
     {
+      "name": "ニンジャスピナー",
+      "slug": "pzgfio5",
+      "count": 3,
+      "release": "",
+      "latestAt": "2026-12-11T16:30:38.000Z"
+    },
+    {
       "name": "ポケモンカード151",
       "slug": "p5k1vnz",
       "count": 3,
       "release": "",
       "latestAt": "2026-12-08T08:48:24.000Z"
+    },
+    {
+      "name": "メガシンフォニア",
+      "slug": "p1ucu6wd",
+      "count": 2,
+      "release": "",
+      "latestAt": "2026-12-12T06:14:33.000Z"
     },
     {
       "name": "ハイクラスパックMEGA",
@@ -198,25 +212,11 @@
       "latestAt": "2026-12-11T13:54:17.000Z"
     },
     {
-      "name": "メガシンフォニア",
-      "slug": "p1ucu6wd",
-      "count": 2,
-      "release": "",
-      "latestAt": "2026-12-11T02:33:22.000Z"
-    },
-    {
       "name": "ロケット団の栄光",
       "slug": "pvmy3ta",
       "count": 2,
       "release": "",
       "latestAt": "2026-12-09T18:10:36.000Z"
-    },
-    {
-      "name": "ニンジャスピナー",
-      "slug": "pzgfio5",
-      "count": 2,
-      "release": "",
-      "latestAt": "2026-12-08T09:20:56.000Z"
     },
     {
       "name": "メガブレイブ",
@@ -239,43 +239,35 @@
       "count": 10
     },
     {
-      "name": "ポケモンカードゲーム プレイヤーズクラブ",
-      "count": 7
-    },
-    {
       "name": "SNKRDUNK",
-      "count": 5
+      "count": 6
     },
     {
       "name": "ポケモンカードチャンネル",
       "count": 5
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 3
-    },
-    {
-      "name": "ファミ通",
-      "count": 3
-    },
-    {
       "name": "ポケモンカードゲーム公式",
       "count": 3
     },
     {
-      "name": "キャラグー",
-      "count": 3
-    },
-    {
-      "name": "GAME Watch",
-      "count": 2
-    },
-    {
-      "name": "インサイド",
+      "name": "Yahoo!ニュース",
       "count": 2
     },
     {
       "name": "山陽新聞",
+      "count": 2
+    },
+    {
+      "name": "ファミ通",
+      "count": 2
+    },
+    {
+      "name": "ニコニコニュース",
+      "count": 2
+    },
+    {
+      "name": "読売新聞",
       "count": 1
     },
     {
@@ -283,7 +275,7 @@
       "count": 1
     },
     {
-      "name": "河北新報オンライン",
+      "name": "キャラグー",
       "count": 1
     },
     {
@@ -291,15 +283,15 @@
       "count": 1
     },
     {
-      "name": "ニコニコニュース",
-      "count": 1
-    },
-    {
       "name": "Goal.com",
       "count": 1
     },
     {
-      "name": "ポケモンカードゲーム トレーナーズウェブサイト",
+      "name": "GAME Watch",
+      "count": 1
+    },
+    {
+      "name": "https://mediadogs.jp/",
       "count": 1
     },
     {
@@ -307,181 +299,161 @@
       "count": 1
     },
     {
+      "name": "インサイド",
+      "count": 1
+    },
+    {
+      "name": "AUTOMATON",
+      "count": 1
+    },
+    {
       "name": "cisanewsafrica.com",
+      "count": 1
+    },
+    {
+      "name": "Infoseek",
       "count": 1
     },
     {
       "name": "日経クロストレンド",
       "count": 1
-    },
-    {
-      "name": "MEDIAMIXI",
-      "count": 1
-    },
-    {
-      "name": "マイナビニュース",
-      "count": 1
     }
   ],
   "topics": [
     {
-      "id": "b37a8b4b04ca",
-      "title": "【ポケポケ】ミラクルデイズの当たりカードと収録カード一覧【ポケモンカードアプリ】",
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
       "summary": "",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/565225",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565225.png?date=1782307542",
-      "leadSource": "GameWith",
-      "publishedAt": "2026-12-11T20:13:54.000Z",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
+      "leadSource": "SNKRDUNK",
+      "publishedAt": "2026-12-12T05:30:57.000Z",
       "sourceCount": 2,
-      "articleCount": 8,
+      "articleCount": 2,
       "categories": [
-        "reveal",
-        "deck"
+        "lottery",
+        "restock"
       ],
       "keywords": [
-        "ポケポケ",
-        "カード",
-        "収録"
+        "抽選",
+        "予約",
+        "抽選情報"
       ],
       "articles": [
         {
-          "title": "【ポケポケ】新パック「銀海の伝説」の収録カード一覧｜プロモカード追加【ポケモンカードアプリ】",
-          "url": "https://gamewith.jp/pokemon-tcg-pocket/592093",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T19:41:10.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケポケ】進撃パラドックスの当たりカードと収録カード一覧【ポケモンカードアプリ】",
-          "url": "https://gamewith.jp/pokemon-tcg-pocket/561436",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T15:04:05.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケポケ】天空の支配者の当たりカードと収録カード一覧【ポケモンカードアプリ】",
-          "url": "https://gamewith.jp/pokemon-tcg-pocket/564725",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T14:35:05.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケポケ】ハイクラスパックMEGA(メガ)の収録カードと当たりカード一覧【ポケモンカードアプリ】",
-          "url": "https://gamewith.jp/pokemon-tcg-pocket/578648",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T13:54:17.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケポケ】ロケット団の野望の当たりカードと収録カード一覧【ポケモンカードアプリ】",
-          "url": "https://gamewith.jp/pokemon-tcg-pocket/573136",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T13:02:21.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケポケ】デュアルフュージョンの収録カードと当たりカード一覧【ポケモンカードアプリ】",
-          "url": "https://gamewith.jp/pokemon-tcg-pocket/583349",
-          "source": "GameWith",
-          "publishedAt": "2026-12-11T12:27:09.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ポケポケ』最新情報が12月10日21時に公開！新パック「銀海の伝説」のさらなる収録カード公開か？",
-          "url": "https://www.inside-games.jp/article/2026/12/10/192397.html",
-          "source": "インサイド",
-          "publishedAt": "2026-12-10T01:15:03.000Z",
+          "title": "【12月9日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczI1RFc2bFRpVVBZMkNEal9oRnZGY3FxTVgwNmZ2QzhVRHcyMjlnS2RCdEMzU2RfSkQ4cm5NTTNlN1JVYkVpU21SNl9uQUFhUzhPSTh0Z1RUdXQ5UWxDWmtkMUZUeF9QZDNjNnpKOVVSWkRaa0VObkJRR0lVQzJxTTEtb3dIWTd4Q1ROUGFBVEVRNUNHZ29GVWpubHVHZXZoYWhVMElCRFhldHROWGRkQlpUa2JCZlhhV0E?oc=5",
+          "source": "Goal.com",
+          "publishedAt": "2026-12-11T09:09:11.000Z",
           "isPR": false
         }
       ]
     },
     {
-      "id": "75597eeee4f3",
-      "title": "シティリーグ2027 シーズン3 シニアリーグ",
+      "id": "4c0fbfc15568",
+      "title": "ポケカが買いたくて…信金の３０歳代元支店長代理、７２回にわたり計３０２７万円着服 (読売新聞オンライン)",
       "summary": "",
-      "url": "https://players.pokemon-card.com/event/detail/1222427/1/20020/20270227/2049635",
-      "image": "https://www.pokemon-card.com/assets/images/og.png?v=1998061658402",
-      "leadSource": "ポケモンカードゲーム プレイヤーズクラブ",
-      "publishedAt": "2026-12-11T09:33:08.000Z",
-      "sourceCount": 2,
-      "articleCount": 7,
-      "categories": [
-        "event"
-      ],
-      "keywords": [
-        "シティリーグ",
-        "シーズン",
-        "ポケモンカードジム"
-      ],
-      "articles": [
-        {
-          "title": "シティリーグ2027 シーズン3 ジュニアリーグ",
-          "url": "https://players.pokemon-card.com/event/detail/1222255/1/20020/20270206/2049642",
-          "source": "ポケモンカードゲーム プレイヤーズクラブ",
-          "publishedAt": "2026-12-11T09:33:08.000Z",
-          "isPR": false
-        },
-        {
-          "title": "シティリーグ2027 シーズン3 オープンリーグ",
-          "url": "https://players.pokemon-card.com/event/detail/1222470/1/13030/20270228/2055441",
-          "source": "ポケモンカードゲーム プレイヤーズクラブ",
-          "publishedAt": "2026-12-11T05:15:12.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！ニュース詳細 | ポケカ公式",
-          "url": "https://www.pokemon-card.com/info/005816.html",
-          "source": "ポケモンカードゲーム トレーナーズウェブサイト",
-          "publishedAt": "2026-12-11T05:10:14.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！",
-          "url": "https://www.pokemon-card.com/info/005816.html",
-          "source": "ポケモンカードゲーム公式",
-          "publishedAt": "2026-12-11T01:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "シティリーグ2027 シーズン2 オープンリーグ",
-          "url": "https://players.pokemon-card.com/event/detail/1170417/result",
-          "source": "ポケモンカードゲーム プレイヤーズクラブ",
-          "publishedAt": "2026-12-10T02:30:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【26/12】ポケモンカードジム ジムバトル",
-          "url": "https://players.pokemon-card.com/event/detail/1204331/1/20958/20261210/2006619",
-          "source": "ポケモンカードゲーム プレイヤーズクラブ",
-          "publishedAt": "2026-12-09T18:41:01.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "e5e1fa42265a",
-      "title": "ポケカ映画「ポケモン：ワイルドカード」、2027年夏公開決定 特報第二弾映像が解禁。ミミッキュに加えエンテイの姿も",
-      "summary": "",
-      "url": "https://game.watch.impress.co.jp/docs/news/2163112.html",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/112/0.jpg",
-      "leadSource": "GAME Watch",
-      "publishedAt": "2026-12-09T02:19:46.000Z",
+      "url": "https://news.yahoo.co.jp/articles/710826ab660a58bc21bfcf4d65a932eaa0d99ef5/images/000",
+      "image": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12T00:45:30.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
         "other"
       ],
       "keywords": [
-        "ワイルドカード",
-        "映画",
-        "年夏公開決定"
+        "信金",
+        "歳代元支店長代理",
+        "万円着服"
       ],
       "articles": [
         {
-          "title": "ポケカ映画「ポケモン：ワイルドカード」、2027年夏公開決定 (GAME Watch)",
-          "url": "https://news.yahoo.co.jp/articles/50898459dfd3785a68b4ec90e8a0b9324b2d9707/images/000",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-09T02:19:00.000Z",
+          "title": "山形市 山形信用金庫 ポケカが買いたくて…信金の３０歳代元支店長代理、７２回にわたり計３０２７万円着服",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wOGRsM0wtMlJobmR5OUhoSU1vWlhFdEdlU21vcUlHVXYtdFpCcG9UYmxteFRTbVRkdE53c2lVZ3FXNHVicU9ncHE4YjdpV2M4cWZJSHlhUFRmUlNpanZtRm0yLWFkNDhFSHF4c1RjNHNWQQ?oc=5",
+          "source": "読売新聞",
+          "publishedAt": "2026-12-12T00:44:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "f7a60137c134",
+      "title": "『ポケモン』7年ぶり新作アニメ映画制作決定 ポケカ題材で『ポケモン：ワイルドカード』2027年公開！制作はCloverWorks",
+      "summary": "",
+      "url": "https://www.sanyonews.jp/article/1981080?rct",
+      "image": "https://static.sanyonews.jp/image/article/size1/a/5/f/4/a5f4dcf02ca13e72432621fd595aacc7_1.jpg",
+      "leadSource": "山陽新聞",
+      "publishedAt": "2026-12-11T17:18:59.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "アニメ",
+        "ワイルドカード",
+        "題材"
+      ],
+      "articles": [
+        {
+          "title": "ポケカ題材の映画『ポケモン：ワイルドカード』2027年夏公開！7年ぶり長編アニメ",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVTBxdDYxTlpQQ29JSUhMVnBURG5pUGZ4cTNPb1MtNTUyTkJoUDV3OXM2UXl6QXRxWDNJbWozZVh6SjU0ZDZkOGlDWTlXZml1WmRhU0FKb0VWaFdTX0xubG5LanFsRS1OakE3QkhwblVlM0Y1dmc?oc=5",
+          "source": "ニコニコニュース",
+          "publishedAt": "2026-12-09T23:48:25.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "e7aab3603bf1",
+      "title": "ピカチュウのポケカが6億円超えで落札！3DSコンテスト限定100枚の超激レアカードに世界騒然",
+      "summary": "",
+      "url": "https://news.nicovideo.jp/watch/nw20116079",
+      "image": "",
+      "leadSource": "ニコニコニュース",
+      "publishedAt": "2026-12-11T09:36:22.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "ピカチュウ",
+        "億円超",
+        "落札"
+      ],
+      "articles": [
+        {
+          "title": "あるピカチュウの「ポケモンカード」、「6億円超え」の価格で落札される。ニンテンドー3DSでファンが描いた、“100枚限り”の非売品",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QZ3l2SUdmWkg2cVR3VTRYVVVJYy0tWDVlNWxwV0pNZWhaWmNjVHVkZkJmbmpIeVhlWkVPUmNBSEJJRVVVa0F4bWMzV2JfUWltUEcwZDc4NDd1UzZQVXpTNTMxaEV4YnVLa3JCXw?oc=5",
+          "source": "AUTOMATON",
+          "publishedAt": "2026-12-10T09:30:18.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "9fa067a8ec61",
+      "title": "【果報は寝て待て】ワザ「トキシックジェム」に弱点はない【ハドウシーカー/クチート竹内のポケカ研究所/ポケカ対戦/メガキラフロルex】",
+      "summary": "拡張パック「ハドウシーカー」収録の新カード「メガキラフロルex」のデッキを研究！ ワザ「トキシックジェム」と特性「いてつくとばり」によって、幸福なエンディングを迎えることはできるのか…？ ＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞ チャンネル登録よろしくね☆ミ https://www.youtub…",
+      "url": "https://www.youtube.com/watch?v=_sdSj1Xo1o8",
+      "image": "https://i4.ytimg.com/vi/_sdSj1Xo1o8/hqdefault.jpg",
+      "leadSource": "ポケモンカードチャンネル",
+      "publishedAt": "2026-12-10T01:15:03.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "reveal",
+        "release"
+      ],
+      "keywords": [],
+      "articles": [
+        {
+          "title": "『ポケポケ』最新情報が12月10日21時に公開！新パック「銀海の伝説」のさらなる収録カード公開か？｜Infoseekニュース",
+          "url": "https://news.infoseek.co.jp/article/inside_192397/",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-10T01:15:03.000Z",
           "isPR": false
         }
       ]
@@ -587,18 +559,18 @@
       "count": 3
     },
     {
-      "id": "2d4828067ab8",
-      "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
-      "url": "https://snkrdunk.com/articles/15475/",
+      "id": "56fe73dfb913",
+      "title": "【ポケカ】サイバージャッジの当たりランキング/買取・相場情報/カードリスト/予約抽選/値段/販売店舗まとめ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGZklYQjdsS1ZvMzZqVnk5b2w1VEhGVGFXanJNcTdENXNrZ01fUHR6clNlNDJLTEZkUGlpWU9ocW5wdTdrVE5JT1htbkI?oc=5",
       "source": "SNKRDUNK",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20231230072339-1.jpeg",
-      "publishedAt": "2026-12-11T07:49:29.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/f04f6f3f-111e-49ff-bcef-40a4a3a1db7c.jpeg",
+      "publishedAt": "2026-12-12T06:26:35.000Z",
       "series": [
         "tcg"
       ],
       "stores": [],
       "products": [
-        "スカーレットex&バイオレットex スペシャルセット"
+        "サイバージャッジ"
       ],
       "isOfficial": false,
       "host": "snkrdunk.com",
@@ -607,24 +579,24 @@
       "deadlineTime": "",
       "start": "",
       "status": "info",
-      "count": 2
+      "count": 8
     },
     {
-      "id": "c9339de978f1",
-      "title": "楽天ブックスのポケカ抽選のやり方｜抽選結果はいつ？無効になる条件も",
-      "url": "https://charagoo.jp/rakutenbooks-pokeca-lottery/",
-      "source": "キャラグー",
-      "image": "",
-      "publishedAt": "2026-12-09T11:03:17.000Z",
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "source": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
+      "publishedAt": "2026-12-12T05:30:57.000Z",
       "series": [
         "tcg"
       ],
-      "stores": [
-        "rakuten"
+      "stores": [],
+      "products": [
+        "インフェルノX"
       ],
-      "products": [],
       "isOfficial": false,
-      "host": "charagoo.jp",
+      "host": "snkrdunk.com",
       "method": "抽選",
       "deadline": "",
       "deadlineTime": "",
@@ -633,32 +605,9 @@
       "count": 1
     },
     {
-      "id": "c00adf944a18",
-      "title": "【ポケカ】ステラミラクルの当たりランキング/買取相場情報/封入率/予約抽選/値段まとめ",
-      "url": "https://snkrdunk.com/articles/22387/",
-      "source": "SNKRDUNK",
-      "image": "https://cdn.snkrdunk.com/uploads/media/b1c9c58e-10fd-4bcd-8a7d-0356a0b80aff.jpeg",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "ステラミラクル"
-      ],
-      "isOfficial": false,
-      "host": "snkrdunk.com",
-      "method": "抽選",
-      "deadline": "",
-      "deadlineTime": "",
-      "start": "",
-      "status": "info",
-      "count": 4
-    },
-    {
       "id": "a9c10216ccde",
       "title": "【12月9日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
-      "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/pokemon-card-lottery-information-2026/blt9aa2212834fd35bf",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczI1RFc2bFRpVVBZMkNEal9oRnZGY3FxTVgwNmZ2QzhVRHcyMjlnS2RCdEMzU2RfSkQ4cm5NTTNlN1JVYkVpU21SNl9uQUFhUzhPSTh0Z1RUdXQ5UWxDWmtkMUZUeF9QZDNjNnpKOVVSWkRaa0VObkJRR0lVQzJxTTEtb3dIWTd4Q1ROUGFBVEVRNUNHZ29GVWpubHVHZXZoYWhVMElCRFhldHROWGRkQlpUa2JCZlhhV0E?oc=5",
       "source": "Goal.com",
       "image": "https://assets.goal.com/images/v3/blt19c9c61a7f596910/pokemon-card-20261127.jpg",
       "publishedAt": "2026-12-11T09:09:11.000Z",
@@ -674,7 +623,7 @@
       "deadlineTime": "",
       "start": "",
       "status": "info",
-      "count": 11
+      "count": 10
     },
     {
       "id": "ac79d340bf00",
@@ -691,27 +640,6 @@
       "isOfficial": true,
       "host": "",
       "method": "先着",
-      "deadline": "",
-      "deadlineTime": "",
-      "start": "",
-      "status": "info",
-      "count": 1
-    },
-    {
-      "id": "63e7627b9fb6",
-      "title": "ポケカ新弾の発売日一覧｜次のパックはいつ？値段と予約・抽選の方法",
-      "url": "https://charagoo.jp/pokemoncard-newset/",
-      "source": "キャラグー",
-      "image": "",
-      "publishedAt": "2026-12-09T11:06:11.000Z",
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "host": "charagoo.jp",
-      "method": "抽選",
       "deadline": "",
       "deadlineTime": "",
       "start": "",
@@ -741,27 +669,6 @@
     }
   ],
   "schedule": [
-    {
-      "id": "c1e245fa14c5",
-      "title": "「EA SPORTS UFC 6」，拡張パック「PRIDE FC」を12月12日に配信。桜庭，ミルコ，ヒョードルらが登場するトレイラーも公開に",
-      "url": "https://www.4gamer.net/games/023/G102323/20261117007/",
-      "source": "4Gamer",
-      "image": "https://www.4gamer.net/games/023/G102323/20261117007/SS/001.jpg",
-      "publishedAt": "2026-11-17T03:06:42.000Z",
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "PRIDE FC"
-      ],
-      "isOfficial": false,
-      "day": "2026-12-12",
-      "time": "",
-      "act": "launch",
-      "actLabel": "配信・公開",
-      "count": 1
-    },
     {
       "id": "0aa6c72ac6c5",
       "title": "【ポケカ】楽天で抽選販売。30周年パックやスペシャルデッキセットMEGA、ハドウシーカーなど。応募期間は12月14日まで",
@@ -1025,22 +932,271 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-11T08:21:43.686Z",
-    "previousCount": 71,
-    "newCount": 22
+    "previousAt": "2026-12-12T01:44:27.821Z",
+    "previousCount": 55,
+    "newCount": 17
   },
   "updateGapMin": 862,
-  "nextUpdateAt": "2026-12-12T16:06:27.821Z",
+  "nextUpdateAt": "2026-12-13T06:28:34.987Z",
   "items": [
     {
+      "id": "824e2fc5086e",
+      "title": "【ポケポケ】新パック「銀海の伝説」の収録カード一覧｜プロモカード追加【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WR3J0b2djVDJBZkJ4aktGQmpMajJJeVpHV2diWTQ3c2pXVU9vVVNqUkhlWTNIT0wyTVlQeU9mWV9mbzM1eHA2RzBja1VORG5YWUx6WU9VUzY?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-12T11:47:27.000Z",
+      "image": "",
+      "categories": [
+        "release",
+        "reveal"
+      ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [
+        "銀海の伝説"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "f1e344fb9da2",
+      "title": "#ポケカ バウンドコーデ👗#秋 #ポケモンカード【ななっぷる】",
+      "url": "https://www.youtube.com/shorts/8wa-NX8XmZY",
+      "host": "youtube.com",
+      "source": "ポケモンカードチャンネル",
+      "summary": "©Pokémon/Nintendo/Creatures/GAME FREAK ポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの商標です。",
+      "publishedAt": "2026-12-12T10:00:35.000Z",
+      "image": "https://i1.ytimg.com/vi/8wa-NX8XmZY/hqdefault.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": true,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "41d3ba27e5de",
+      "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/12更新】",
+      "url": "https://snkrdunk.com/articles/33304/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-12T09:14:15.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/9e96f1c2-b6a6-4392-882d-c6596faff947.jpeg",
+      "categories": [
+        "restock"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "30th CELEBRATION"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "efc2da2e488a",
+      "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/11更新】",
+      "url": "https://snkrdunk.com/articles/33824/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-12T08:19:47.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/9e4f17a0-fe48-4f82-a73f-9de8890f61ee.png",
+      "categories": [
+        "restock"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "ハドウシーカー"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "df31c8624653",
+      "title": "【ポケカ】ブラッキーex SAR仕様の買取・相場価格と値段推移｜30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
+      "url": "https://snkrdunk.com/articles/32473/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-12T07:15:28.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/263ddb20-d0d3-494e-b042-4709524c6ce1.jpeg",
+      "categories": [
+        "market",
+        "release"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "30th CELEBRATION"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "56fe73dfb913",
+      "title": "【ポケカ】サイバージャッジの当たりランキング/買取・相場情報/カードリスト/予約抽選/値段/販売店舗まとめ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGZklYQjdsS1ZvMzZqVnk5b2w1VEhGVGFXanJNcTdENXNrZ01fUHR6clNlNDJLTEZkUGlpWU9ocW5wdTdrVE5JT1htbkI?oc=5",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-12T06:26:35.000Z",
+      "image": "",
+      "categories": [
+        "market",
+        "lottery"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "サイバージャッジ"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "0528f7b9bb26",
+      "title": "【ポケカ】メガシンフォニアの収録カードリスト一覧/最新情報【2025年8月1日発売】",
+      "url": "https://snkrdunk.com/articles/28959/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-12T06:14:33.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/5c4ca69d-2aa2-4196-a8e1-7d58f488a9a8.jpeg",
+      "categories": [
+        "reveal",
+        "release"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "メガシンフォニア"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-12T05:30:57.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
+      "categories": [
+        "lottery"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "インフェルノX"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "dc6d1605bf3a",
+      "title": "【ポケポケ】ビークインexデッキのレシピと評価【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/570623",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-12T04:29:04.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/570623.png?date=1785392810",
+      "categories": [
+        "deck"
+      ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "fb5d2f431909",
+      "title": "【ポケポケ】ランクマッチの環境デッキと相性表|C1シーズン【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/594713",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-12T02:50:15.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/594713.png?date=1796716215",
+      "categories": [
+        "deck"
+      ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
       "id": "4c0fbfc15568",
-      "title": "ポケカが買いたくて…信金の３０歳代元支店長代理、７２回にわたり計３０２７万円着服（読売新聞オンライン）",
-      "url": "https://news.yahoo.co.jp/articles/710826ab660a58bc21bfcf4d65a932eaa0d99ef5",
+      "title": "ポケカが買いたくて…信金の３０歳代元支店長代理、７２回にわたり計３０２７万円着服 (読売新聞オンライン)",
+      "url": "https://news.yahoo.co.jp/articles/710826ab660a58bc21bfcf4d65a932eaa0d99ef5/images/000",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-12T00:45:30.000Z",
       "image": "https://s.yimg.jp/images/news-web/versions/20261211-37055a9/all/images/ogp_default.png",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "57d506d3067f",
+      "title": "山形市 山形信用金庫 ポケカが買いたくて…信金の３０歳代元支店長代理、７２回にわたり計３０２７万円着服",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wOGRsM0wtMlJobmR5OUhoSU1vWlhFdEdlU21vcUlHVXYtdFpCcG9UYmxteFRTbVRkdE53c2lVZ3FXNHVicU9ncHE4YjdpV2M4cWZJSHlhUFRmUlNpanZtRm0yLWFkNDhFSHF4c1RjNHNWQQ?oc=5",
+      "host": "yomiuri.co.jp",
+      "source": "読売新聞",
+      "summary": "",
+      "publishedAt": "2026-12-12T00:44:00.000Z",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -1075,50 +1231,6 @@
       "isNew": false
     },
     {
-      "id": "64209e90cd0b",
-      "title": "【ポケポケ】メガディアンシーexデッキのレシピと評価【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/565898",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T22:08:24.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565898.png?date=1782796925",
-      "categories": [
-        "deck"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "efc2da2e488a",
-      "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/11更新】",
-      "url": "https://snkrdunk.com/articles/33824/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-11T21:21:22.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/9e4f17a0-fe48-4f82-a73f-9de8890f61ee.png",
-      "categories": [
-        "restock"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "ハドウシーカー"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
       "id": "33f6f55e4022",
       "title": "ポケモンカードが“闇の通貨”に？ 1枚1600万円、精巧な偽物も横行する過熱市場の裏側【THE TIME,】【追っかけTIME】",
       "url": "https://newsdig.tbs.co.jp/articles/-/3143628",
@@ -1137,19 +1249,20 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "01e6f654bf7f",
-      "title": "【ポケポケ】デデンネexデッキのレシピと評価【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/565897",
+      "id": "05b09cc76a18",
+      "title": "【ポケポケ】ブイブイ!ブイブイミッションイベントのパック内容・ミッション一覧【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/589471",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-11T20:43:01.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565897.png?date=1782796902",
+      "publishedAt": "2026-12-11T19:08:52.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589471.png?date=1795193492",
       "categories": [
-        "deck"
+        "deck",
+        "event"
       ],
       "series": [
         "pocket"
@@ -1158,40 +1271,63 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": false
+      "isNew": true
     },
     {
-      "id": "78d8e9b92903",
-      "title": "【26/12】ポケモンカードジム ジムバトル／小学生以下（スタンダード）",
-      "url": "https://players.pokemon-card.com/event/detail/1217588/1/21968/20261226/2021516",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
+      "id": "f7a60137c134",
+      "title": "『ポケモン』7年ぶり新作アニメ映画制作決定 ポケカ題材で『ポケモン：ワイルドカード』2027年公開！制作はCloverWorks",
+      "url": "https://www.sanyonews.jp/article/1981080?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-11T20:16:48.000Z",
-      "image": "",
+      "publishedAt": "2026-12-11T17:18:59.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/a/5/f/4/a5f4dcf02ca13e72432621fd595aacc7_1.jpg",
       "categories": [
-        "event"
+        "other"
       ],
       "series": [
         "tcg"
       ],
       "stores": [],
       "products": [],
-      "isOfficial": true,
+      "isOfficial": false,
       "isPR": false,
-      "isNew": false
+      "isNew": true
     },
     {
-      "id": "b37a8b4b04ca",
-      "title": "【ポケポケ】ミラクルデイズの当たりカードと収録カード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/565225",
+      "id": "e0fee8499b21",
+      "title": "【ポケカ】ニンジャスピナー当たりカードランキング｜全120種の買取価格",
+      "url": "https://charagoo.jp/ninjaspinner-winning/",
+      "host": "charagoo.jp",
+      "source": "キャラグー",
+      "summary": "",
+      "publishedAt": "2026-12-11T16:30:38.000Z",
+      "image": "https://charagoo.jp/wp-content/uploads/2026/12/ninjaspinner-winning_image_1.webp",
+      "categories": [
+        "reveal",
+        "market"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "ニンジャスピナー"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "fad59dbfd3c3",
+      "title": "【ポケポケ】自身入れ替え・にげる補助効果のおすすめカード一覧【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42d1RBdDctQjYyNjZmUFQzRTQ1QzE4b1VJR0tZSUd4aDFLU01BMEdYN0kwSTAySUpVX0trODJ0eTNhRE8wZW5lUEZqODI3UE90NFQzdG5IVFo?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-11T20:13:54.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565225.png?date=1782307542",
+      "publishedAt": "2026-12-11T16:09:33.000Z",
+      "image": "",
       "categories": [
-        "reveal",
         "deck"
       ],
       "series": [
@@ -1202,30 +1338,6 @@
       "isOfficial": false,
       "isPR": false,
       "isNew": true
-    },
-    {
-      "id": "824e2fc5086e",
-      "title": "【ポケポケ】新パック「銀海の伝説」の収録カード一覧｜プロモカード追加【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/592093",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T19:41:10.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/592093.png?date=1796214136",
-      "categories": [
-        "release",
-        "reveal"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [
-        "銀海の伝説"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
     },
     {
       "id": "3a29c3fefe74",
@@ -1238,6 +1350,27 @@
       "image": "https://img.gamewith.jp/article/thumbnail/rectangle/561436.png?date=1779369911",
       "categories": [
         "reveal",
+        "deck"
+      ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "81dc0e1af3c6",
+      "title": "【ポケポケ】ダメージ軽減効果のおすすめカード一覧【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/507486",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-11T14:56:06.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/507486.png?date=1752565950",
+      "categories": [
         "deck"
       ],
       "series": [
@@ -1269,52 +1402,7 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "0051ca37f286",
-      "title": "【ポケポケ】メガカイリューexデッキのレシピと評価【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/586071",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T14:29:09.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586071.png?date=1793283564",
-      "categories": [
-        "deck"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "44f4f43622f8",
-      "title": "【ポケポケ】ハイクラスパックMEGA(メガ)の収録カードと当たりカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/578648",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T13:54:17.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/578648.png?date=1790261909",
-      "categories": [
-        "reveal",
-        "release"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [
-        "ハイクラスパックMEGA"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "21beed7ca646",
@@ -1324,7 +1412,7 @@
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-11T13:02:21.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/573136.png?date=1787237535",
       "categories": [
         "reveal",
         "deck"
@@ -1336,46 +1424,22 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "8353103bff63",
-      "title": "【ポケポケ】デュアルフュージョンの収録カードと当たりカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/583349",
+      "id": "76fbf34848a7",
+      "title": "【ポケポケ】ベンチ狙撃のおすすめカード一覧【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55ZkNNZW1XQVM5NjBTT3Zma2VfaHRCajNHN1FWOXNaRGlsbjhGSTJjUDFBRW9qWXFCdk81RnE2bEhTaU5LMTU1SFU3YnpueHM5NkUxRk8wTEc?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-11T12:27:09.000Z",
+      "publishedAt": "2026-12-11T11:32:24.000Z",
       "image": "",
       "categories": [
-        "reveal",
         "deck"
       ],
       "series": [
         "pocket"
-      ],
-      "stores": [],
-      "products": [
-        "デュアルフュージョン"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "d246da79b70d",
-      "title": "山形信金30代職員が約3000万円着服して1000万円でポケモンカード購入",
-      "url": "https://kahoku.news/articles/JY776M1KCWKHN.html",
-      "host": "kahoku.news",
-      "source": "河北新報オンライン",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:15:00.000Z",
-      "image": "https://kahoku.news/images/2026/12/11/JY776M1KCWKHN/001_size7.jpg?timestamp=20261212103023",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
       ],
       "stores": [],
       "products": [],
@@ -1405,7 +1469,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dea44e3aeb10",
@@ -1426,12 +1490,12 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e7aab3603bf1",
       "title": "ピカチュウのポケカが6億円超えで落札！3DSコンテスト限定100枚の超激レアカードに世界騒然",
-      "url": "https://news.nicovideo.jp/watch/nw20116079?news_ref",
+      "url": "https://news.nicovideo.jp/watch/nw20116079",
       "host": "news.nicovideo.jp",
       "source": "ニコニコニュース",
       "summary": "",
@@ -1447,59 +1511,17 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "75597eeee4f3",
-      "title": "シティリーグ2027 シーズン3 シニアリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1222427/1/20020/20270227/2049635",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:33:08.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "ff0db0605a80",
-      "title": "シティリーグ2027 シーズン3 ジュニアリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1222255/1/20020/20270206/2049642",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:33:08.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a9c10216ccde",
       "title": "【12月9日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
-      "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/pokemon-card-lottery-information-2026/blt9aa2212834fd35bf",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczI1RFc2bFRpVVBZMkNEal9oRnZGY3FxTVgwNmZ2QzhVRHcyMjlnS2RCdEMzU2RfSkQ4cm5NTTNlN1JVYkVpU21SNl9uQUFhUzhPSTh0Z1RUdXQ5UWxDWmtkMUZUeF9QZDNjNnpKOVVSWkRaa0VObkJRR0lVQzJxTTEtb3dIWTd4Q1ROUGFBVEVRNUNHZ29GVWpubHVHZXZoYWhVMElCRFhldHROWGRkQlpUa2JCZlhhV0E?oc=5",
       "host": "goal.com",
       "source": "Goal.com",
       "summary": "",
       "publishedAt": "2026-12-11T09:09:11.000Z",
-      "image": "https://assets.goal.com/images/v3/blt19c9c61a7f596910/pokemon-card-20261127.jpg",
+      "image": "",
       "categories": [
         "lottery",
         "restock"
@@ -1510,72 +1532,6 @@
       "stores": [],
       "products": [],
       "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "2d4828067ab8",
-      "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
-      "url": "https://snkrdunk.com/articles/15475/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-11T07:49:29.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20231230072339-1.jpeg",
-      "categories": [
-        "lottery",
-        "release"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "スカーレットex&バイオレットex スペシャルセット"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "7cdf81fa1bb3",
-      "title": "シティリーグ2027 シーズン3 オープンリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1222470/1/13030/20270228/2055441",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-11T05:15:12.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "e6992ad8612e",
-      "title": "「シティリーグ2027 シーズン3」がポケモンカードジムでスタート！ニュース詳細 | ポケカ公式",
-      "url": "https://www.pokemon-card.com/info/005816.html",
-      "host": "pokemon-card.com",
-      "source": "ポケモンカードゲーム トレーナーズウェブサイト",
-      "summary": "",
-      "publishedAt": "2026-12-11T05:10:14.000Z",
-      "image": "https://www.pokemon-card.com/assets/images/og.png?v=1998061658402",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
       "isPR": false,
       "isNew": false
     },
@@ -1603,6 +1559,28 @@
       "isNew": false
     },
     {
+      "id": "b8ef4e3e4eef",
+      "title": "ポケモン映画『ワイルドカード』、入場者特典にポケカ配布を心配する声 マクドナルドの騒動や転売の前例、特典は未発表",
+      "url": "https://mediadogs.jp/2026/12/11/pokemon-wildcard-movie-bonus-pokeca/",
+      "host": "mediadogs.jp",
+      "source": "https://mediadogs.jp/",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:45:26.000Z",
+      "image": "https://mediadogs.jp/wp-content/uploads/2026/12/pokemon-wildcard-tokuten-eyecatch.webp",
+      "categories": [
+        "promo",
+        "market"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
       "id": "e1e34103ea31",
       "title": "画像ページ (2/4) 映画『ポケモン：ワイルドカード』2027年夏に公開決定。ポケカをテーマに、現実世界を舞台とした物語が展開",
       "url": "https://www.famitsu.com/article/images/202612/96607/956866",
@@ -1621,7 +1599,7 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "efcac500e094",
@@ -1730,25 +1708,25 @@
       "isNew": false
     },
     {
-      "id": "1582e79f1fbb",
-      "title": "シティリーグ2027 シーズン2 オープンリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1170417/result",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
+      "id": "65be41bf30e3",
+      "title": "あるピカチュウの「ポケモンカード」、「6億円超え」の価格で落札される。ニンテンドー3DSでファンが描いた、“100枚限り”の非売品",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QZ3l2SUdmWkg2cVR3VTRYVVVJYy0tWDVlNWxwV0pNZWhaWmNjVHVkZkJmbmpIeVhlWkVPUmNBSEJJRVVVa0F4bWMzV2JfUWltUEcwZDc4NDd1UzZQVXpTNTMxaEV4YnVLa3JCXw?oc=5",
+      "host": "automaton-media.com",
+      "source": "AUTOMATON",
       "summary": "",
-      "publishedAt": "2026-12-10T02:30:00.000Z",
+      "publishedAt": "2026-12-10T09:30:18.000Z",
       "image": "",
       "categories": [
-        "event"
+        "other"
       ],
       "series": [
         "tcg"
       ],
       "stores": [],
       "products": [],
-      "isOfficial": true,
+      "isOfficial": false,
       "isPR": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "635148a7f726",
@@ -1773,13 +1751,13 @@
     },
     {
       "id": "adf073ff336b",
-      "title": "『ポケポケ』最新情報が12月10日21時に公開！新パック「銀海の伝説」のさらなる収録カード公開か？",
-      "url": "https://www.inside-games.jp/article/2026/12/10/192397.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
+      "title": "『ポケポケ』最新情報が12月10日21時に公開！新パック「銀海の伝説」のさらなる収録カード公開か？｜Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/inside_192397/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
       "publishedAt": "2026-12-10T01:15:03.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1818489.jpg",
+      "image": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192397_0-enlarge.jpg",
       "categories": [
         "reveal",
         "release"
@@ -1794,6 +1772,27 @@
       "isOfficial": false,
       "isPR": false,
       "isNew": false
+    },
+    {
+      "id": "8946b3e16589",
+      "title": "ポケカ題材の映画『ポケモン：ワイルドカード』2027年夏公開！7年ぶり長編アニメ",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVTBxdDYxTlpQQ29JSUhMVnBURG5pUGZ4cTNPb1MtNTUyTkJoUDV3OXM2UXl6QXRxWDNJbWozZVh6SjU0ZDZkOGlDWTlXZml1WmRhU0FKb0VWaFdTX0xubG5LanFsRS1OakE3QkhwblVlM0Y1dmc?oc=5",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-09T23:48:25.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
     },
     {
       "id": "d35495417a6c",
@@ -1813,48 +1812,6 @@
       "stores": [],
       "products": [],
       "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "f803920000f3",
-      "title": "【26/12】ポケモンカードジム トレーナーズリーグ（マスターリーグ）",
-      "url": "https://players.pokemon-card.com/event/detail/1216293/1/14685/20261224/2029456",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-09T18:59:10.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "865af926084c",
-      "title": "【26/12】ポケモンカードジム ジムバトル",
-      "url": "https://players.pokemon-card.com/event/detail/1204331/1/20958/20261210/2006619",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-09T18:41:01.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
       "isPR": false,
       "isNew": false
     },
@@ -1880,96 +1837,6 @@
       "isNew": false
     },
     {
-      "id": "5e5a7bf797e9",
-      "title": "ポケカ新弾の当たりランキング｜ハドウシーカーと30thの買取価格",
-      "url": "https://charagoo.jp/pokeka-newset-hitcards/",
-      "host": "charagoo.jp",
-      "source": "キャラグー",
-      "summary": "",
-      "publishedAt": "2026-12-09T13:16:49.000Z",
-      "image": "",
-      "categories": [
-        "release",
-        "reveal"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "ハドウシーカー"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "c372a729e012",
-      "title": "画像ページ (4/4) 映画『ポケモン：ワイルドカード』2027年夏に公開決定。ポケカをテーマに、現実世界を舞台とした物語が展開",
-      "url": "https://www.famitsu.com/article/images/202612/96607/956867",
-      "host": "famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:34:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/96607/ab6e7f4594bd5ab43b4c5ce751b79a420.jpg?x=1280",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "63e7627b9fb6",
-      "title": "ポケカ新弾の発売日一覧｜次のパックはいつ？値段と予約・抽選の方法",
-      "url": "https://charagoo.jp/pokemoncard-newset/",
-      "host": "charagoo.jp",
-      "source": "キャラグー",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:06:11.000Z",
-      "image": "",
-      "categories": [
-        "lottery",
-        "release"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "c9339de978f1",
-      "title": "楽天ブックスのポケカ抽選のやり方｜抽選結果はいつ？無効になる条件も",
-      "url": "https://charagoo.jp/rakutenbooks-pokeca-lottery/",
-      "host": "charagoo.jp",
-      "source": "キャラグー",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:03:17.000Z",
-      "image": "",
-      "categories": [
-        "lottery"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [
-        "rakuten"
-      ],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
       "id": "9fa067a8ec61",
       "title": "【果報は寝て待て】ワザ「トキシックジェム」に弱点はない【ハドウシーカー/クチート竹内のポケカ研究所/ポケカ対戦/メガキラフロルex】",
       "url": "https://www.youtube.com/watch?v=_sdSj1Xo1o8",
@@ -1990,159 +1857,6 @@
         "ハドウシーカー"
       ],
       "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "41d3ba27e5de",
-      "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/9更新】 | スニーカーダンク",
-      "url": "https://snkrdunk.com/articles/33304/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/9e96f1c2-b6a6-4392-882d-c6596faff947.jpeg",
-      "categories": [
-        "restock"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "30th CELEBRATION"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "c00adf944a18",
-      "title": "【ポケカ】ステラミラクルの当たりランキング/買取相場情報/封入率/予約抽選/値段まとめ",
-      "url": "https://snkrdunk.com/articles/22387/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/b1c9c58e-10fd-4bcd-8a7d-0356a0b80aff.jpeg",
-      "categories": [
-        "market",
-        "lottery"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "ステラミラクル"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "eb559f3f4173",
-      "title": "博多の橋でポケカバトル 『ポケモン：ワイルドカード』が描く「現実世界」は何が違うのか | ニュース | IT×エンタメの最前線を届ける",
-      "url": "https://mediamixi.jp/news/20972/",
-      "host": "mediamixi.jp",
-      "source": "MEDIAMIXI",
-      "summary": "",
-      "publishedAt": "2026-12-09T07:53:08.000Z",
-      "image": "https://mediamixi.jp/app/uploads/2026/12/1209_002.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "8ac8eeb4595b",
-      "title": "【ポケカ】クリスマスプレゼントにおすすめ！厳選PSA10品&シングルカードを予算別に紹介！",
-      "url": "https://snkrdunk.com/articles/33871/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-09T07:44:29.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/7ecba864-ca19-4b23-862b-f5f7c3a2d90f.jpeg",
-      "categories": [
-        "promo",
-        "deck"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "49fb8fc6ec4b",
-      "title": "【ポケモン映画史上初】最新作『ポケモン：ワイルドカード』は現実世界を舞台にポケカプレイヤーの旅を描く - 2027年夏公開",
-      "url": "https://news.mynavi.jp/article/20261209-5518994/",
-      "host": "news.mynavi.jp",
-      "source": "マイナビニュース",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:26:28.000Z",
-      "image": "https://news.mynavi.jp/article/20261209-5518994/ogp_images/ogp.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "e5e1fa42265a",
-      "title": "ポケカ映画「ポケモン：ワイルドカード」、2027年夏公開決定 特報第二弾映像が解禁。ミミッキュに加えエンテイの姿も",
-      "url": "https://game.watch.impress.co.jp/docs/news/2163112.html",
-      "host": "game.watch.impress.co.jp",
-      "source": "GAME Watch",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:19:46.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/112/0.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "5c7e208aa7c3",
-      "title": "ポケカ映画「ポケモン：ワイルドカード」、2027年夏公開決定 (GAME Watch)",
-      "url": "https://news.yahoo.co.jp/articles/50898459dfd3785a68b4ec90e8a0b9324b2d9707/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:19:00.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4z2PSXdscz-FnrkxFJ9E5wtDFPkkETNFFgCWoIhAmUoR37TS1Cr3T2_HSQpvZDDP9y2Xh0lvBhOLhun6MDvzN_xT9uJVaLtemO_5kSg7i6YU",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
       "isPR": false,
       "isNew": false
     },
@@ -2208,28 +1922,6 @@
       "products": [
         "ハドウシーカー"
       ],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "05b2c101f0a4",
-      "title": "【ポケカ新商品】発売前に開封！【ポケモンカード/ななっぷる】",
-      "url": "https://www.youtube.com/watch?v=VrcakyW5m_I",
-      "host": "youtube.com",
-      "source": "ポケモンカードチャンネル",
-      "summary": "12月11日（金）発売のポケカ商品をななっぷるが紹介🌟 今回もカワイイ商品がいっぱいだよ🥰 ■商品に関する注意事項 ※発売日や価格は、予告なしに変更する場合がございます。あらかじめ、ご了承ください。 ※店舗によって、取り扱い商品や商品在庫数量が異なります。 ※数量には限りがございますので、品切れの際は、ご容赦くだ…",
-      "publishedAt": "2026-12-05T10:00:13.000Z",
-      "image": "https://i3.ytimg.com/vi/VrcakyW5m_I/hqdefault.jpg",
-      "categories": [
-        "release",
-        "restock"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
       "isOfficial": true,
       "isPR": false,
       "isNew": false
