@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:37:21.225Z",
+  "updatedAt": "2026-12-27T00:01:42.750Z",
   "site": {
     "title": "ポケカ速報",
     "tagline": "ポケモンカードの抽選・予約・新弾・再販・大会のニュースを、あちこちから集めてまとめています。",
@@ -7,13 +7,13 @@
     "gaId": "",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 65,
-  "todayCount": 4,
+  "total": 59,
+  "todayCount": 8,
   "categories": [
     {
       "id": "lottery",
       "label": "抽選・予約",
-      "count": 9
+      "count": 13
     },
     {
       "id": "restock",
@@ -23,37 +23,37 @@
     {
       "id": "release",
       "label": "新弾・新商品",
-      "count": 8
+      "count": 6
     },
     {
       "id": "reveal",
       "label": "新カード",
-      "count": 4
+      "count": 5
     },
     {
       "id": "event",
       "label": "大会・イベント",
-      "count": 17
+      "count": 15
     },
     {
       "id": "promo",
       "label": "プロモ・特典",
-      "count": 3
+      "count": 2
     },
     {
       "id": "market",
       "label": "相場・買取",
-      "count": 9
+      "count": 7
     },
     {
       "id": "deck",
       "label": "デッキ・攻略",
-      "count": 15
+      "count": 19
     },
     {
       "id": "caution",
       "label": "注意喚起・事件",
-      "count": 2
+      "count": 0
     },
     {
       "id": "goods",
@@ -63,14 +63,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 15
+      "count": 10
     }
   ],
   "series": [
     {
       "id": "tcg",
       "label": "ポケカ",
-      "count": 54
+      "count": 48
     },
     {
       "id": "pocket",
@@ -141,7 +141,7 @@
       "slug": "pzh9pu2",
       "count": 31,
       "release": "2026-10-29",
-      "latestAt": "2026-12-25T17:53:05.000Z"
+      "latestAt": "2026-12-26T18:44:32.000Z"
     },
     {
       "name": "30th CELEBRATION",
@@ -153,7 +153,7 @@
     {
       "name": "ストームエメラルダ",
       "slug": "pt1yqkt",
-      "count": 28,
+      "count": 27,
       "release": "",
       "latestAt": "2026-12-26T07:31:41.000Z"
     },
@@ -270,26 +270,22 @@
     },
     {
       "name": "ポケモンカードゲーム プレイヤーズクラブ",
-      "count": 12
+      "count": 11
     },
     {
       "name": "GameWith",
       "count": 10
     },
     {
-      "name": "山陽新聞",
-      "count": 4
-    },
-    {
-      "name": "ポケモンカードゲームトレーナーズウェブサイト",
-      "count": 4
-    },
-    {
       "name": "ポケモンカードチャンネル",
       "count": 4
     },
     {
-      "name": "Yahoo!ニュース",
+      "name": "山陽新聞",
+      "count": 3
+    },
+    {
+      "name": "ファミ通",
       "count": 3
     },
     {
@@ -297,11 +293,15 @@
       "count": 2
     },
     {
-      "name": "Goal.com",
-      "count": 1
+      "name": "ポケモンカードゲーム トレーナーズウェブサイト",
+      "count": 2
     },
     {
-      "name": "TBS NEWS DIG",
+      "name": "ポケモンカードゲームトレーナーズウェブサイト",
+      "count": 2
+    },
+    {
+      "name": "Goal.com",
       "count": 1
     },
     {
@@ -313,11 +313,7 @@
       "count": 1
     },
     {
-      "name": "FNNプライムオンライン",
-      "count": 1
-    },
-    {
-      "name": "いこーよニュース",
+      "name": "Yahoo!ニュース",
       "count": 1
     },
     {
@@ -329,19 +325,11 @@
       "count": 1
     },
     {
-      "name": "ファミ通",
-      "count": 1
-    },
-    {
-      "name": "BeInCrypto",
+      "name": "沖縄タイムス社",
       "count": 1
     },
     {
       "name": "下野新聞社",
-      "count": 1
-    },
-    {
-      "name": "南日本新聞",
       "count": 1
     }
   ],
@@ -355,7 +343,7 @@
       "leadSource": "Goal.com",
       "publishedAt": "2026-12-26T09:51:08.000Z",
       "sourceCount": 2,
-      "articleCount": 2,
+      "articleCount": 4,
       "categories": [
         "lottery",
         "restock"
@@ -368,66 +356,23 @@
       "articles": [
         {
           "title": "【ポケカ】スターターセットex「イーブイex」「ゾロア&ゾロアークex」「ニャオハ&マスカーニャex」の予約・抽選情報まとめ【7/23更新】",
-          "url": "https://snkrdunk.com/articles/32658/",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KT3RUcXlaVjlfZnQxN1dnNy1IU3RuTmtKWVdIYjFFZlJQcUhkX0JueDllYmhlOVIwZlRyRlc3UFhBWFJXMWxvRHppSi0?oc=5",
           "source": "SNKRDUNK",
           "publishedAt": "2026-12-26T03:48:48.000Z",
           "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "f820ecfe02d6",
-      "title": "4000万ウォン相当のポケモンカード盗んだ20代2人に執行猶予 ／釜山（朝鮮日報日本語版）",
-      "summary": "",
-      "url": "https://news.yahoo.co.jp/articles/da8af15737f27431ac48e0a907d07fb96f5e0fbe",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00080034-chosun-000-9-view.jpg?exp=10800",
-      "leadSource": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T03:21:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "ウォン",
-        "執行猶予",
-        "釜山"
-      ],
-      "articles": [
+        },
         {
-          "title": "ポケカ840枚、4080万ウォン分を盗んだアルバイト2人に執行猶予 ／釜山",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT3d5SWdqQkxBay1NNnZyWDJid1EwZEF1WXFVaEVCSm5zVDc1UnJGb0QwTjREREFfLXY4SGE3c25CT0p2WmZNOHJ2NzhmMTluZDI4OXJFMjdkcmV4SnBBbHRFYm1kTXlNRXNzT1hEUWNFdFB2OGNCak4xLWVoWlVrVFROVdIBfEFVX3lxTE5kSkFqR2Q2R3JxNHE2MzBYQzN3a3FDS2RWWVdQa1YtZzBjQU9oNlFUYmdrUWwzU2ZiVGk0cVJORkxkUElFVTRFZnBwZy1VcGNpRjdid0NyWDVpcVJzdGlaRDJCS09oQkNkcnhWTDktVURzUTNvNDVfMnRUTjc?oc=5",
-          "source": "朝鮮日報",
-          "publishedAt": "2026-12-25T05:25:00.000Z",
+          "title": "【ポケカ】MEGAドリームexの予約・抽選情報まとめ【11/27更新】 | スニーカーダンク",
+          "url": "https://snkrdunk.com/articles/30468/",
+          "source": "SNKRDUNK",
+          "publishedAt": "2026-12-26T01:06:35.000Z",
           "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "90d6a51d25b1",
-      "title": "狙われたポケモンカード わずか2分半で被害額1000万円 グランドオープン控えたカードショップに侵入、福袋や未開封ボックスなど約1000点が盗まれる＝静岡・浜松市",
-      "summary": "",
-      "url": "https://newsdig.tbs.co.jp/articles/gallery/3178893",
-      "image": "https://newsdig.ismcdn.jp/mwimgs/7/1/1200w/img_711fc2ff8fff2a917c1e4228c5b73fcd690958.jpg",
-      "leadSource": "TBS NEWS DIG",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "caution",
-        "other"
-      ],
-      "keywords": [
-        "万円",
-        "福袋",
-        "静岡"
-      ],
-      "articles": [
+        },
         {
-          "title": "100万円のポケモンカードなど被害1000万円 福袋など盗む犯行の一部始終 「なんとしても捕まえる」 静岡・浜松市",
-          "url": "https://www.fnn.jp/articles/-/1179121",
-          "source": "FNNプライムオンライン",
-          "publishedAt": "2026-12-25T10:24:00.000Z",
+          "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+          "url": "https://snkrdunk.com/articles/29945/",
+          "source": "SNKRDUNK",
+          "publishedAt": "2026-12-25T22:01:55.000Z",
           "isPR": false
         }
       ]
@@ -456,6 +401,35 @@
           "url": "https://xtrend.nikkei.com/atcl/tre/hitdb/2026/00024/",
           "source": "日経クロストレンド",
           "publishedAt": "2026-12-25T06:58:33.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "efb4ce0a6d45",
+      "title": "３０周年の「ポケモンカードゲーム」が世代を超えて愛される理由 デッキの組み方、試合運び…ＡＩ活用し練習するトッププレーヤー親子",
+      "summary": "",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1995801",
+      "image": "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg",
+      "leadSource": "沖縄タイムス社",
+      "publishedAt": "2026-12-24T04:00:01.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "deck",
+        "other"
+      ],
+      "keywords": [
+        "周年",
+        "世代",
+        "理由"
+      ],
+      "articles": [
+        {
+          "title": "３０周年の「ポケモンカードゲーム」が世代を超えて愛される理由",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EQUo4dTAwZ19Od3AxeGNWUzkweVFaWnI3RGM0aXpSUEV3aE90VnNMdk1jM25nLWRfRXdOdE00akVKQWlrTHdvbk1PeWpmX2ltRlY1N0I4UXNQT3c?oc=5",
+          "source": "下野新聞社",
+          "publishedAt": "2026-12-24T04:00:01.000Z",
           "isPR": false
         }
       ]
@@ -493,7 +467,7 @@
       "url": "https://snkrdunk.com/articles/30971/",
       "source": "SNKRDUNK",
       "image": "https://cdn.snkrdunk.com/uploads/media/c7472b76-892e-4d61-877f-679253ce4280.jpeg",
-      "publishedAt": "2026-12-26T12:41:13.000Z",
+      "publishedAt": "2026-12-26T17:39:47.000Z",
       "series": [
         "tcg"
       ],
@@ -513,9 +487,9 @@
     {
       "id": "f89652dbf367",
       "title": "【ポケカ】ハイクラスパック「VMAXクライマックス」の収録・当たりカードリスト/予約/抽選/定価/販売店舗まとめ",
-      "url": "https://snkrdunk.com/articles/11634/",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OeXJudXJZZ0hCV0h0M19HZFgta1BudGsyTjR5NkxlT29FZ2Zmc3dxSnkwamFDdExjS3VZemNLa3ZTZWd0UmZHRFJPZEc?oc=5",
       "source": "SNKRDUNK",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20221124022245-0.jpeg",
+      "image": "https://cdn.snkrdunk.com/uploads/media/20240108091345-0.jpeg",
       "publishedAt": "2026-12-26T09:27:22.000Z",
       "series": [
         "tcg"
@@ -557,21 +531,21 @@
       "count": 3
     },
     {
-      "id": "2290a9a42f8d",
-      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
-      "url": "https://snkrdunk.com/articles/29945/",
+      "id": "2d4828067ab8",
+      "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Tb01LTGZuNEdySDZpR2FsQUlkWjdtVGlfcnFKRXptMm5LZEtpV2JPcFRtcHlid2dyZmRsZDNFMVhDaFc3OTM5Z1VzZ3c?oc=5",
       "source": "SNKRDUNK",
-      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
-      "publishedAt": "2026-12-25T22:01:55.000Z",
+      "image": "",
+      "publishedAt": "2026-12-25T22:05:16.000Z",
       "series": [
         "tcg"
       ],
       "stores": [],
       "products": [
-        "インフェルノX"
+        "スカーレットex&バイオレットex スペシャルセット"
       ],
       "isOfficial": false,
-      "host": "",
+      "host": "snkrdunk.com",
       "method": "抽選",
       "deadline": "",
       "deadlineTime": "",
@@ -582,9 +556,9 @@
     {
       "id": "b66ed822c888",
       "title": "画像ページ (7/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど",
-      "url": "https://www.famitsu.com/article/images/202612/97159/962880",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRml4UXEwdHFrUVZ5bG5CMUdZN3g4RXRYS09PUWlJTkhtanQzMWFNVXJjZU0zZ1NkLVpySlNHUUt6RkNpNFg1MjNKYWM4SWRKcXhSQXF5RUw3NDRuM2pPd0taTTNfUU5SN0E?oc=5",
       "source": "ファミ通",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/afe5df232cafa4c4e0f1a0294418e5660.jpg?x=1280",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/a156005c5baf40ff51a327f1c34f2975b.jpg?x=1280",
       "publishedAt": "2026-12-24T19:51:00.000Z",
       "series": [
         "tcg"
@@ -602,6 +576,29 @@
       "start": "",
       "status": "info",
       "count": 7
+    },
+    {
+      "id": "56fe73dfb913",
+      "title": "【ポケカ】サイバージャッジの当たりランキング/買取・相場情報/カードリスト/予約抽選/値段/販売店舗まとめ",
+      "url": "https://snkrdunk.com/articles/17844/",
+      "source": "SNKRDUNK",
+      "image": "https://cdn.snkrdunk.com/uploads/media/20240125134552-0.jpeg",
+      "publishedAt": "2026-12-24T19:00:43.000Z",
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "サイバージャッジ"
+      ],
+      "isOfficial": false,
+      "host": "",
+      "method": "抽選",
+      "deadline": "",
+      "deadlineTime": "",
+      "start": "",
+      "status": "info",
+      "count": 1
     },
     {
       "id": "5dd934e6dfba",
@@ -623,27 +620,6 @@
       "start": "",
       "status": "info",
       "count": 14
-    },
-    {
-      "id": "bb16bf4a045f",
-      "title": "【ポケカ】スターターセットex「イーブイex」「ゾロア&ゾロアークex」「ニャオハ&マスカーニャex」の予約・抽選情報まとめ【7/23更新】",
-      "url": "https://snkrdunk.com/articles/32658/",
-      "source": "SNKRDUNK",
-      "image": "https://cdn.snkrdunk.com/uploads/media/481c237c-2202-4390-9642-c405ebd48b9c.jpeg",
-      "publishedAt": "2026-12-26T03:48:48.000Z",
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "host": "snkrdunk.com",
-      "method": "抽選",
-      "deadline": "",
-      "deadlineTime": "",
-      "start": "",
-      "status": "info",
-      "count": 1
     },
     {
       "id": "ac79d340bf00",
@@ -693,7 +669,7 @@
       "url": "https://www.famitsu.com/article/images/202612/97159/962874",
       "source": "ファミ通",
       "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/af3ccdd27d2000e3f9255a7e3e2c48800.jpg?x=1280",
-      "publishedAt": "2026-12-11T07:20:00.000Z",
+      "publishedAt": "2026-12-24T19:51:00.000Z",
       "series": [
         "tcg"
       ],
@@ -732,6 +708,27 @@
       "count": 1
     },
     {
+      "id": "2d4828067ab8",
+      "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Tb01LTGZuNEdySDZpR2FsQUlkWjdtVGlfcnFKRXptMm5LZEtpV2JPcFRtcHlid2dyZmRsZDNFMVhDaFc3OTM5Z1VzZ3c?oc=5",
+      "source": "SNKRDUNK",
+      "image": "",
+      "publishedAt": "2026-12-25T22:05:16.000Z",
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "スカーレットex&バイオレットex スペシャルセット"
+      ],
+      "isOfficial": false,
+      "day": "2027-01-20",
+      "time": "",
+      "act": "release",
+      "actLabel": "発売",
+      "count": 1
+    },
+    {
       "id": "04e81ecbdad6",
       "title": "DMMマイカ主催「カードショップ対抗 ポケカ大会2027」1月20日（水）東京・六本木で開催決定",
       "url": "https://prtimes.jp/main/html/rd/p/000000058.000138326.html",
@@ -751,27 +748,6 @@
       "act": "event",
       "actLabel": "開催",
       "count": 2
-    },
-    {
-      "id": "2d4828067ab8",
-      "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
-      "url": "https://snkrdunk.com/articles/15475/",
-      "source": "SNKRDUNK",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20231230072339-1.jpeg",
-      "publishedAt": "2026-12-20T09:51:05.000Z",
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "スカーレットex&バイオレットex スペシャルセット"
-      ],
-      "isOfficial": false,
-      "day": "2027-01-20",
-      "time": "",
-      "act": "release",
-      "actLabel": "発売",
-      "count": 1
     },
     {
       "id": "78f4f325fe25",
@@ -836,7 +812,7 @@
       "url": "https://www.famitsu.com/article/images/202612/97159/962875",
       "source": "ファミ通",
       "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/a156005c5baf40ff51a327f1c34f2975b.jpg?x=1280",
-      "publishedAt": "2026-12-12T03:01:00.000Z",
+      "publishedAt": "2026-12-24T19:51:00.000Z",
       "series": [
         "tcg"
       ],
@@ -877,9 +853,9 @@
     {
       "id": "ef7a530c90ea",
       "title": "「チャンピオンズリーグ2027 宮城」 2027年2月12日（金）～14日（日）開催！ニュース詳細 | ポケカ公式",
-      "url": "https://www.pokemon-card.com/info/005787.html",
-      "source": "ポケモンカードゲームトレーナーズウェブサイト",
-      "image": "https://www.pokemon-card.com/assets/images/og.png?v=1998061658402",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pZ0hVQkY2Z243M192UExQUUptVlVHb24waEhRNkhBY3RYZWFtbTh4SWNJMUNDajZyRV8tSngzMXNjZFBoUFpMYzVIRDY2WDlRUEhVaVVNdjk?oc=5",
+      "source": "ポケモンカードゲーム トレーナーズウェブサイト",
+      "image": "",
       "publishedAt": "2026-12-25T05:03:51.000Z",
       "series": [
         "tcg"
@@ -957,12 +933,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-26T16:53:09.436Z",
-    "previousCount": 66,
-    "newCount": 8
+    "previousAt": "2026-12-26T20:37:21.225Z",
+    "previousCount": 65,
+    "newCount": 10
   },
-  "updateGapMin": 274,
-  "nextUpdateAt": "2026-12-27T01:11:21.225Z",
+  "updateGapMin": 230,
+  "nextUpdateAt": "2026-12-27T03:51:42.750Z",
   "items": [
     {
       "id": "4c0bd3828749",
@@ -986,22 +962,47 @@
       "isNew": false
     },
     {
-      "id": "794c9a514f21",
-      "title": "韓国の無人店舗、子どもがポケモンカード240枚を万引き…30分間に48回繰り返す（KOREA WAVE）",
-      "url": "https://news.yahoo.co.jp/articles/8fc6fafd5f172a04c64ec24e6ad10dcb31ca7421",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "b37a8b4b04ca",
+      "title": "【ポケポケ】ミラクルデイズの当たりカードと収録カード一覧【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPbXJ1eFN0ZmZ0VzlBWjVKbURuSk93VzhscVphWU1HdFhQT2JQYkYteS1SLXRMX2pTRmRTd1ZTTWZwN1REM0tUX0hITHRuUHBMMS1HX0UzTUk?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-26T20:15:14.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-03669273-clc_korea-000-1-view.jpg?exp=10800",
+      "publishedAt": "2026-12-26T22:26:33.000Z",
+      "image": "",
       "categories": [
-        "other"
+        "reveal",
+        "deck"
       ],
       "series": [
-        "tcg"
+        "pocket"
       ],
       "stores": [],
       "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "8353103bff63",
+      "title": "【ポケポケ】デュアルフュージョンの収録カードと当たりカード一覧【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fMzhvSWZpZHlYYlFvTnMwT0NDS2V1ckVEN2pRQ2laVVZrWUNDYVlHMk5LS19nX1B1azlmVlN2TEc0ZVR1Q1Njalp3cHI5Q2s5ZEpfanlWRV8?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-26T18:44:32.000Z",
+      "image": "",
+      "categories": [
+        "reveal",
+        "deck"
+      ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [
+        "デュアルフュージョン"
+      ],
       "isOfficial": false,
       "isPR": false,
       "isNew": true
@@ -1030,67 +1031,28 @@
       "isNew": false
     },
     {
-      "id": "fad59dbfd3c3",
-      "title": "【ポケポケ】自身入れ替え・にげる補助効果のおすすめカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/466481",
-      "host": "gamewith.jp",
-      "source": "GameWith",
+      "id": "4206076203a1",
+      "title": "【ポケカ】パラダイムトリガーの当たりランキングと買取価格・相場一覧まとめ",
+      "url": "https://snkrdunk.com/articles/14275/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
       "summary": "",
-      "publishedAt": "2026-12-26T17:37:51.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/466481.png?date=1796277308",
+      "publishedAt": "2026-12-26T18:03:14.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/f5209586-3795-48f4-82d4-d496eb2a0134.png",
       "categories": [
-        "deck"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "e2f3901bb85e",
-      "title": "『ポケモン』新作映画、2027年夏に公開決定 7年ぶり新作でポケカ題材「夏はポケモン」復活！舞台は初の現実世界で日本",
-      "url": "https://www.sanyonews.jp/article/2034575",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-26T17:10:00.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/8/c/a/8/8ca8439d948b0c9e3ba998ee0ebcdf41_1.jpg",
-      "categories": [
-        "other"
+        "market",
+        "reveal"
       ],
       "series": [
         "tcg"
       ],
       "stores": [],
-      "products": [],
+      "products": [
+        "パラダイムトリガー"
+      ],
       "isOfficial": false,
       "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "b4aa7763e400",
-      "title": "デッキを表示 | ポケカ公式 デッキコード=yMpypp-Ql1exm-RRppMy",
-      "url": "https://www.pokemon-card.com/deck/confirm.html/deckID/yMpypp-Ql1exm-RRppMy/",
-      "host": "pokemon-card.com",
-      "source": "ポケモンカードゲームトレーナーズウェブサイト",
-      "summary": "",
-      "publishedAt": "2026-12-26T13:09:11.000Z",
-      "image": "https://www.pokemon-card.com/deck/deckView.php/deckID/yMpypp-Ql1exm-RRppMy.png?v=1998061658402",
-      "categories": [
-        "deck"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "c3572f07ab43",
@@ -1099,7 +1061,7 @@
       "host": "snkrdunk.com",
       "source": "SNKRDUNK",
       "summary": "",
-      "publishedAt": "2026-12-26T12:41:13.000Z",
+      "publishedAt": "2026-12-26T17:39:47.000Z",
       "image": "https://cdn.snkrdunk.com/uploads/media/c7472b76-892e-4d61-877f-679253ce4280.jpeg",
       "categories": [
         "market",
@@ -1117,44 +1079,19 @@
       "isNew": false
     },
     {
-      "id": "ccabeed8fafd",
-      "title": "【ポケカ】ポケモンカード151の当たりランキング/買取相場/封入率/予約抽選/値段まとめ | スニーカーダンク",
-      "url": "https://snkrdunk.com/articles/16466/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
+      "id": "fad59dbfd3c3",
+      "title": "【ポケポケ】自身入れ替え・にげる補助効果のおすすめカード一覧【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42d1RBdDctQjYyNjZmUFQzRTQ1QzE4b1VJR0tZSUd4aDFLU01BMEdYN0kwSTAySUpVX0trODJ0eTNhRE8wZW5lUEZqODI3UE90NFQzdG5IVFo?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-26T12:01:05.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/aead94d8-945e-4e30-8efa-0eebe321a959.png",
+      "publishedAt": "2026-12-26T17:37:51.000Z",
+      "image": "",
       "categories": [
-        "market",
-        "lottery"
+        "deck"
       ],
       "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "ポケモンカード151"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "1f81585d227d",
-      "title": "【ポケカ】ゴッホピカチュウの買取・相場価格と値段推移｜ゴッホ美術館×ポケモンコラボ",
-      "url": "https://snkrdunk.com/articles/20582/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-26T11:01:23.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20250131101501-0.png",
-      "categories": [
-        "market",
-        "goods"
-      ],
-      "series": [
-        "tcg"
+        "pocket"
       ],
       "stores": [],
       "products": [],
@@ -1163,41 +1100,80 @@
       "isNew": false
     },
     {
-      "id": "598fde8371c9",
-      "title": "【ポケカ】ロストアビスの当たりランキング/買取相場情報/封入率/予約再販抽選/値段まとめ",
-      "url": "https://snkrdunk.com/articles/13404/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
+      "id": "07c569b8483f",
+      "title": "【ポケポケ】ロケット団のマタドガスexデッキのレシピと評価【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GTWRWSXg5eFRrQ3Q4eFJ6M0VMN2RiSm9oN21zbmtXWWdReFBueHU3ektfdC1wOHM0cmY0RTdjM0ozQlMwRXQwLVNOWmVEdUYzdzhLVU1kR1E?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-26T10:43:36.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/f30fb37d-3b0e-41e6-89f1-83b1166c9cab.png",
+      "publishedAt": "2026-12-26T16:52:09.000Z",
+      "image": "",
       "categories": [
-        "market",
-        "lottery"
+        "deck"
       ],
       "series": [
-        "tcg"
+        "pocket"
       ],
       "stores": [],
-      "products": [
-        "ロストアビス"
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "01e6f654bf7f",
+      "title": "【ポケポケ】デデンネexデッキのレシピと評価【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4LXNuSFktQkdfTXZXTFdkTFRvVjFiY0haR1U4Ujg2d0s5U1lBcm9vd3JEcXhxZFpsWEFYMlJHZGRscGl3SERIZ29JZklQbWNFd180SHNpRm4?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-26T15:33:12.000Z",
+      "image": "",
+      "categories": [
+        "deck"
       ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [],
       "isOfficial": false,
       "isPR": false,
       "isNew": true
     },
     {
-      "id": "79a58c5765f9",
-      "title": "【ポケカ】フクオカのピカチュウ プロモの買取・相場価格と値段推移｜スペシャルBOX「フクオカ」",
-      "url": "https://snkrdunk.com/articles/29067/",
+      "id": "b4aa7763e400",
+      "title": "デッキを表示 | ポケカ公式 デッキコード=yMpypp-Ql1exm-RRppMy",
+      "url": "https://www.pokemon-card.com/deck/confirm.html/deckID/yMpypp-Ql1exm-RRppMy/",
+      "host": "pokemon-card.com",
+      "source": "ポケモンカードゲーム トレーナーズウェブサイト",
+      "summary": "",
+      "publishedAt": "2026-12-26T13:09:11.000Z",
+      "image": "https://www.pokemon-card.com/deck/deckView.php/deckID/yMpypp-Ql1exm-RRppMy.png?v=1998061658402",
+      "categories": [
+        "deck"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": true,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "1f81585d227d",
+      "title": "【ポケカ】ゴッホピカチュウの買取・相場価格と値段推移｜ゴッホ美術館×ポケモンコラボ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwNTU0VnpuY1ROYnZpekRabkFmSmkzTEstamZnY2VRUFBYRTJSVmRmRkliQktiZTdlamhubFV0bGNMMlBlaU96UFlVcnc?oc=5",
       "host": "snkrdunk.com",
       "source": "SNKRDUNK",
       "summary": "",
-      "publishedAt": "2026-12-26T10:32:47.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20250924025828-1.jpeg",
+      "publishedAt": "2026-12-26T11:01:23.000Z",
+      "image": "",
       "categories": [
         "market",
-        "release"
+        "goods"
       ],
       "series": [
         "tcg"
@@ -1274,17 +1250,17 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f89652dbf367",
       "title": "【ポケカ】ハイクラスパック「VMAXクライマックス」の収録・当たりカードリスト/予約/抽選/定価/販売店舗まとめ",
-      "url": "https://snkrdunk.com/articles/11634/",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OeXJudXJZZ0hCV0h0M19HZFgta1BudGsyTjR5NkxlT29FZ2Zmc3dxSnkwamFDdExjS3VZemNLa3ZTZWd0UmZHRFJPZEc?oc=5",
       "host": "snkrdunk.com",
       "source": "SNKRDUNK",
       "summary": "",
       "publishedAt": "2026-12-26T09:27:22.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20221124022245-0.jpeg",
+      "image": "",
       "categories": [
         "lottery",
         "reveal"
@@ -1303,7 +1279,7 @@
     {
       "id": "f803920000f3",
       "title": "【26/12】ポケモンカードジム トレーナーズリーグ（オープンリーグ）",
-      "url": "https://players.pokemon-card.com/event/detail/1218855/1/19757/20261227/2021616",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeWp1UXlXc3djLWg3MVlZNjJJVzdrdy0tLVo3Z2Z4aFlxbUdhTWpCRFRCYnBaNHN5bkllUU5YVFJIV20wN3kzd2VZX1p0ZU9rR19maWFvRk5fQ1VGc0lTajhReEE5ZmRySWRfSXg1V1ZudEFhNE9GUUlXOGMyT0hfcXJHcDA?oc=5",
       "host": "players.pokemon-card.com",
       "source": "ポケモンカードゲーム プレイヤーズクラブ",
       "summary": "",
@@ -1324,12 +1300,12 @@
     {
       "id": "2579fb478e5b",
       "title": "【ポケカ】ロケット団の栄光の当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
-      "url": "https://snkrdunk.com/articles/27332/",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwLTZ0Rm5GUUd5Y2ZyNmlTcEY1TXFjWTFlTTZIemJ1ODd6WDdPYzZoRlF0T3hWalFQMFhLaXBJSU9pVjFMRzZyNzF0REk?oc=5",
       "host": "snkrdunk.com",
       "source": "SNKRDUNK",
       "summary": "",
       "publishedAt": "2026-12-26T05:26:09.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20250417100209-0.jpeg",
+      "image": "",
       "categories": [
         "market",
         "lottery"
@@ -1370,38 +1346,16 @@
       "isNew": false
     },
     {
-      "id": "efb4ce0a6d45",
-      "title": "３０周年の「ポケモンカードゲーム」が世代を超えて愛される理由 デッキの組み方、試合運び…ＡＩ活用し練習するトッププレーヤー親子：山陽新聞デジタル｜さんデジ",
-      "url": "https://www.sanyonews.jp/photo/detail?article_id",
+      "id": "de2661fda8e4",
+      "title": "ポケモンカード体験会実施 inイオンモールむさし村山 つむぐひろば",
+      "url": "https://www.sanyonews.jp/article/1965061?rct",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-26T04:26:57.000Z",
-      "image": "",
+      "publishedAt": "2026-12-26T03:52:14.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/177148/16/resize/d177148-16-0c354ab1369fde270770-0.jpg",
       "categories": [
-        "deck"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "eb05c6fbba49",
-      "title": "【ポケカ】見返り美人ピカチュウ プロモの買取価格と最新相場と値段推移",
-      "url": "https://snkrdunk.com/articles/18539/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-26T03:59:53.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/070f949c-762a-49f6-b572-b0ff72aa2e95.png",
-      "categories": [
-        "market",
-        "promo"
+        "event"
       ],
       "series": [
         "tcg"
@@ -1415,12 +1369,12 @@
     {
       "id": "bb16bf4a045f",
       "title": "【ポケカ】スターターセットex「イーブイex」「ゾロア&ゾロアークex」「ニャオハ&マスカーニャex」の予約・抽選情報まとめ【7/23更新】",
-      "url": "https://snkrdunk.com/articles/32658/",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KT3RUcXlaVjlfZnQxN1dnNy1IU3RuTmtKWVdIYjFFZlJQcUhkX0JueDllYmhlOVIwZlRyRlc3UFhBWFJXMWxvRHppSi0?oc=5",
       "host": "snkrdunk.com",
       "source": "SNKRDUNK",
       "summary": "",
       "publishedAt": "2026-12-26T03:48:48.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/481c237c-2202-4390-9642-c405ebd48b9c.jpeg",
+      "image": "",
       "categories": [
         "lottery",
         "release"
@@ -1432,72 +1386,7 @@
       "products": [],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
-    },
-    {
-      "id": "f820ecfe02d6",
-      "title": "4000万ウォン相当のポケモンカード盗んだ20代2人に執行猶予 ／釜山（朝鮮日報日本語版）",
-      "url": "https://news.yahoo.co.jp/articles/da8af15737f27431ac48e0a907d07fb96f5e0fbe",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-26T03:21:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00080034-chosun-000-9-view.jpg?exp=10800",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
       "isNew": false
-    },
-    {
-      "id": "87f3793f7427",
-      "title": "シティリーグ2027 シーズン2 シニアリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1170130/result",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-26T02:00:00.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "ccdf5176544a",
-      "title": "ギャラドス 初版 : 旧裏 [PMCG1-1](拡張パック「ポケットモンスター カードゲーム」初版)",
-      "url": "https://snkrdunk.com/apparels/92173/used/55345403",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-26T01:37:44.000Z",
-      "image": "https://snkrdunk.com/apparels/92173/used/55345403/opengraph-image?c19ad04227fce4cf",
-      "categories": [
-        "release"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [
-        "ポケットモンスター カードゲーム"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
     },
     {
       "id": "527e58544fd0",
@@ -1520,30 +1409,122 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "90d6a51d25b1",
-      "title": "狙われたポケモンカード わずか2分半で被害額1000万円 グランドオープン控えたカードショップに侵入、福袋や未開封ボックスなど約1000点が盗まれる＝静岡・浜松市",
-      "url": "https://newsdig.tbs.co.jp/articles/gallery/3178893",
-      "host": "newsdig.tbs.co.jp",
-      "source": "TBS NEWS DIG",
+      "id": "87f3793f7427",
+      "title": "シティリーグ2027 シーズン2 シニアリーグ",
+      "url": "https://players.pokemon-card.com/event/detail/1170129/result",
+      "host": "players.pokemon-card.com",
+      "source": "ポケモンカードゲーム プレイヤーズクラブ",
       "summary": "",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "image": "https://newsdig.ismcdn.jp/mwimgs/7/1/1200w/img_711fc2ff8fff2a917c1e4228c5b73fcd690958.jpg",
+      "publishedAt": "2026-12-26T01:30:00.000Z",
+      "image": "",
       "categories": [
-        "caution"
+        "event"
       ],
       "series": [
         "tcg"
       ],
-      "stores": [
-        "cardshop"
-      ],
+      "stores": [],
       "products": [],
+      "isOfficial": true,
+      "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "d3692794648a",
+      "title": "【ポケカ】MEGAドリームexの予約・抽選情報まとめ【11/27更新】 | スニーカーダンク",
+      "url": "https://snkrdunk.com/articles/30468/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-26T01:06:35.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/b643a748-1030-4250-ba01-57988f9642b0.jpeg",
+      "categories": [
+        "lottery"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "MEGAドリームex"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "598fde8371c9",
+      "title": "【ポケカ】ロストアビスの当たりランキング/買取相場情報/封入率/予約再販抽選/値段まとめ",
+      "url": "https://snkrdunk.com/articles/13404/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-25T22:09:00.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/f30fb37d-3b0e-41e6-89f1-83b1166c9cab.png",
+      "categories": [
+        "market",
+        "lottery"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "ロストアビス"
+      ],
       "isOfficial": false,
       "isPR": false,
       "isNew": false
+    },
+    {
+      "id": "2d4828067ab8",
+      "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Tb01LTGZuNEdySDZpR2FsQUlkWjdtVGlfcnFKRXptMm5LZEtpV2JPcFRtcHlid2dyZmRsZDNFMVhDaFc3OTM5Z1VzZ3c?oc=5",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-25T22:05:16.000Z",
+      "image": "",
+      "categories": [
+        "lottery",
+        "release"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "スカーレットex&バイオレットex スペシャルセット"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-25T22:01:55.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
+      "categories": [
+        "lottery"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "インフェルノX"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
     },
     {
       "id": "0fdac38859e4",
@@ -1566,79 +1547,33 @@
       ],
       "isOfficial": false,
       "isPR": false,
+      "isNew": false
+    },
+    {
+      "id": "cd95e344c97c",
+      "title": "【ポケポケ】メガマフォクシーexデッキのレシピと評価【ポケモンカードアプリ】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FWHJCVU16QUkycE9RN2V1N2RtWEVRZnlqR2JkdTl2UWJvakNsQWNyWFJ6UXpyMnBnYkJPUnByV2x3SHlLRkRESXlsYXprSEhVb18tRjJhemk?oc=5",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-25T19:38:08.000Z",
+      "image": "",
+      "categories": [
+        "deck"
+      ],
+      "series": [
+        "pocket"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
       "isNew": true
-    },
-    {
-      "id": "07c569b8483f",
-      "title": "【ポケポケ】ロケット団のマタドガスexデッキのレシピと評価【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/574034",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T20:14:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574034.png?date=1787807965",
-      "categories": [
-        "deck"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "44f4f43622f8",
-      "title": "【ポケポケ】ハイクラスパックMEGA(メガ)の収録カードと当たりカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/578648",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T19:10:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/578648.png?date=1790261909",
-      "categories": [
-        "reveal",
-        "release"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [
-        "ハイクラスパックMEGA"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "b37a8b4b04ca",
-      "title": "【ポケポケ】ミラクルデイズの当たりカードと収録カード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/565225",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T18:54:41.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565225.png?date=1782307542",
-      "categories": [
-        "reveal",
-        "deck"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
     },
     {
       "id": "4ccdf38362ba",
       "title": "【ポケポケ】エリートデッキ(メガレックウザex)の入手方法【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/586176",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsTHlucDQ4X1RveDVRTVdPV0swdkJGNUZzWlVRSld0ajltNVpzUnllMFEzMXIxT2ptRFVYLTdfYVAzaTZPNVlsMFZ1MjVqdGN5Zk1JMHhfSXo?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
@@ -1701,7 +1636,7 @@
     {
       "id": "656f17e7a2fe",
       "title": "【ポケポケ】ガラルニャイキングexデッキのレシピと評価【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/595884",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80N2FtYmRyT0ZWMmxmU29IYjhwX01Hc0o4YXk0OW1WTVlZR29rTGpvcmNzSlcydndNUlpxZnE1dEEwbF8tcDFOTllPY0RBNGZOVElBTEZXNzI?oc=5",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
@@ -1786,37 +1721,14 @@
       "isNew": false
     },
     {
-      "id": "39122ac72ed8",
-      "title": "【ポケポケ】銀海の伝説の所持率チェッカー【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/595875",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T14:14:10.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595875.png?date=1797414085",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [
-        "銀海の伝説"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
       "id": "d744e5754867",
       "title": "実家から出てきたポケカ「もしかしてやばい額いく？」 ネット「やば！」「メルカリ今この値段です」（ENCOUNT）",
-      "url": "https://news.yahoo.co.jp/articles/ff70b66318728df8ae732ecf3af1d8460be131da",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nUUVLaGV5Q3otTHhIOGlBQmlVaFlKOGJhczZQNmowMGtVWHMxdlJQcm5wN0ZMUUxmSEROdzFZeVJYMDFweGZtYV9iaFh6MVhlaEJNdUtfVWsyM0xDOEhncFVNemQzc3dURnVoM3ppQkUzOFM5UzRhOC00anYzR00?oc=5",
       "host": "news.yahoo.co.jp",
       "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-25T13:40:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-01123179-encount-000-2-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "market"
       ],
@@ -1830,30 +1742,9 @@
       "isNew": false
     },
     {
-      "id": "e7c818c2ac52",
-      "title": "【ポケポケ】相手入れ替え効果のおすすめカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/466693",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T13:26:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/466693.png?date=1796277999",
-      "categories": [
-        "deck"
-      ],
-      "series": [
-        "pocket"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": true
-    },
-    {
       "id": "991d60fec156",
       "title": "【27/1】ポケモンカードジム ジムバトル",
-      "url": "https://players.pokemon-card.com/event/detail/1233000/1/14666/20270113/2035140",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFpBTVprM29JYXpRQk5YYTJ2U2ZNbHN4U2o2bXQzSXBwTjBDam1lSm1zYmozOVBPMXQzcVpXVVFTMS1adkpKeXFySmkwMFhnM0N4YjEzZjhHel8zc3dTVWEycjFSMUd3X3JuQ1QyTHVvbTNBZ2hkaDZJS1JzSkdISnBKanc?oc=5",
       "host": "players.pokemon-card.com",
       "source": "ポケモンカードゲーム プレイヤーズクラブ",
       "summary": "",
@@ -1868,48 +1759,6 @@
       "stores": [],
       "products": [],
       "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "d4b4d0134bfe",
-      "title": "100万円のポケモンカードなど被害1000万円 福袋など盗む犯行の一部始終 「なんとしても捕まえる」 静岡・浜松市",
-      "url": "https://www.fnn.jp/articles/-/1179121",
-      "host": "fnn.jp",
-      "source": "FNNプライムオンライン",
-      "summary": "",
-      "publishedAt": "2026-12-25T10:24:00.000Z",
-      "image": "https://fnn.ismcdn.jp/mwimgs/f/2/1200/img_f23da894cbb7c7297662b6d04bd02bfb439626.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "6386e6d1c6ef",
-      "title": "駿河屋が福岡市に3店舗目！ポケモンカードやフィギュア、プラモなど30万点が3/24集結",
-      "url": "https://report.iko-yo.net/articles/36708",
-      "host": "report.iko-yo.net",
-      "source": "いこーよニュース",
-      "summary": "",
-      "publishedAt": "2026-12-25T08:07:26.000Z",
-      "image": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/37135/normal.jpg?1798185681",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
       "isPR": false,
       "isNew": false
     },
@@ -1958,12 +1807,12 @@
     {
       "id": "380a15576772",
       "title": "大会概要ニュース詳細 | ポケカ公式",
-      "url": "https://www.pokemon-card.com/info/005828.html",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51emg5S3drcWk1Z09KRFpKTTZSNU5XNE5kR0pvQnMwRDAtS2M1R2t3X3JBdmVxdEdHOE5GLVQwNG5KYW5WS3BETXJxMzgwNEYwbDZVSkQ0YV8?oc=5",
       "host": "pokemon-card.com",
       "source": "ポケモンカードゲームトレーナーズウェブサイト",
       "summary": "",
       "publishedAt": "2026-12-25T05:11:04.000Z",
-      "image": "https://www.pokemon-card.com/assets/images/og.png?v=1998061658402",
+      "image": "",
       "categories": [
         "event"
       ],
@@ -1979,12 +1828,12 @@
     {
       "id": "ef7a530c90ea",
       "title": "「チャンピオンズリーグ2027 宮城」 2027年2月12日（金）～14日（日）開催！ニュース詳細 | ポケカ公式",
-      "url": "https://www.pokemon-card.com/info/005787.html",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pZ0hVQkY2Z243M192UExQUUptVlVHb24waEhRNkhBY3RYZWFtbTh4SWNJMUNDajZyRV8tSngzMXNjZFBoUFpMYzVIRDY2WDlRUEhVaVVNdjk?oc=5",
       "host": "pokemon-card.com",
-      "source": "ポケモンカードゲームトレーナーズウェブサイト",
+      "source": "ポケモンカードゲーム トレーナーズウェブサイト",
       "summary": "",
       "publishedAt": "2026-12-25T05:03:51.000Z",
-      "image": "https://www.pokemon-card.com/assets/images/og.png?v=1998061658402",
+      "image": "",
       "categories": [
         "event"
       ],
@@ -2040,48 +1889,6 @@
       "isNew": false
     },
     {
-      "id": "1582e79f1fbb",
-      "title": "シティリーグ2027 シーズン2 オープンリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1170347/result",
-      "host": "players.pokemon-card.com",
-      "source": "ポケモンカードゲーム プレイヤーズクラブ",
-      "summary": "",
-      "publishedAt": "2026-12-25T04:00:00.000Z",
-      "image": "",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "de2661fda8e4",
-      "title": "ポケモンカード体験会実施 inイオンモールむさし村山 つむぐひろば",
-      "url": "https://www.sanyonews.jp/article/1965061?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-25T03:37:57.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/177148/16/resize/d177148-16-0c354ab1369fde270770-0.jpg",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
-      "isPR": false,
-      "isNew": false
-    },
-    {
       "id": "e2a8c2e89a5a",
       "title": "年末年始のサービス提供について",
       "url": "https://www.pokemon-card.com/info/005827.html",
@@ -2105,7 +1912,7 @@
     {
       "id": "c952278641d5",
       "title": "ポケカ交流会",
-      "url": "https://players.pokemon-card.com/event/detail/1223950/1/19445/20270130/2053454",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmxkcUtBLUJEUW4ySTNmN2NCRllxeE1YUHkxc2RlSmNHMWpvM1Bsa0NRUXhmaGFiSWNrdDhfYzhBdjJ0MlZRaWhFclEtR3ZSLURrcGk5RjlEZzB5M0tFenlBTjgzcm1zWmMwMjN5QkZaOF83V2dRNHRaWFZSdVpBSUE3Vks?oc=5",
       "host": "players.pokemon-card.com",
       "source": "ポケモンカードゲーム プレイヤーズクラブ",
       "summary": "",
@@ -2126,12 +1933,12 @@
     {
       "id": "b66ed822c888",
       "title": "画像ページ (7/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど",
-      "url": "https://www.famitsu.com/article/images/202612/97159/962880",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRml4UXEwdHFrUVZ5bG5CMUdZN3g4RXRYS09PUWlJTkhtanQzMWFNVXJjZU0zZ1NkLVpySlNHUUt6RkNpNFg1MjNKYWM4SWRKcXhSQXF5RUw3NDRuM2pPd0taTTNfUU5SN0E?oc=5",
       "host": "famitsu.com",
       "source": "ファミ通",
       "summary": "",
       "publishedAt": "2026-12-24T19:51:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/afe5df232cafa4c4e0f1a0294418e5660.jpg?x=1280",
+      "image": "",
       "categories": [
         "lottery",
         "deck"
@@ -2147,6 +1954,56 @@
       "isOfficial": false,
       "isPR": false,
       "isNew": false
+    },
+    {
+      "id": "930f3c78cc62",
+      "title": "画像ページ (2/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど",
+      "url": "https://www.famitsu.com/article/images/202612/97159/962875",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-24T19:51:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/a156005c5baf40ff51a327f1c34f2975b.jpg?x=1280",
+      "categories": [
+        "lottery",
+        "deck"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "ストームエメラルダ",
+        "ハドウシーカー"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "415a5e1489ed",
+      "title": "画像ページ (1/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど",
+      "url": "https://www.famitsu.com/article/images/202612/97159/962874",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-24T19:51:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/famitsu/97159/af3ccdd27d2000e3f9255a7e3e2c48800.jpg?x=1280",
+      "categories": [
+        "lottery",
+        "deck"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [
+        "ストームエメラルダ",
+        "ハドウシーカー"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
     },
     {
       "id": "d19b91ae2dfa",
@@ -2174,7 +2031,7 @@
     {
       "id": "0597b2db50b5",
       "title": "ポケモンカードゲーム プレイヤーズクラブ",
-      "url": "https://players.pokemon-card.com/event/detail/1216391/1/20958/20261225/2006663",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHdJZzRRV1hwSm8wa2RrdzFNdXJnbU1jRThuUDdqc3hLa05ZcXdYOHhJVjExR1g4UHkxTkdNUGs2Mk81TC13QlQxekluUzVRN2VNUTQtNC1YNUpXUkdIbUFfdjVuNk5kUFBEOThhNmF5RkZ0bm9uenN6NVhUVU1EX2hwTjI?oc=5",
       "host": "players.pokemon-card.com",
       "source": "ポケモンカードゲーム プレイヤーズクラブ",
       "summary": "",
@@ -2235,16 +2092,37 @@
       "isNew": false
     },
     {
-      "id": "3ec927fd9f0a",
-      "title": "ポケモンカード窃盗、米国と日本で急増",
-      "url": "https://jp.beincrypto.com/pokemon-card-thefts-japan-us-collectible-boom/",
-      "host": "jp.beincrypto.com",
-      "source": "BeInCrypto",
+      "id": "c1a71ecdbf35",
+      "title": "ポケカ世界一 岡山県勢５人が挑む ２８～３０日 米サンフランシスコ",
+      "url": "https://www.sanyonews.jp/photo/detail?article_id",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-24T13:01:58.000Z",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
       "image": "",
       "categories": [
-        "caution"
+        "other"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "stores": [],
+      "products": [],
+      "isOfficial": false,
+      "isPR": false,
+      "isNew": true
+    },
+    {
+      "id": "efb4ce0a6d45",
+      "title": "３０周年の「ポケモンカードゲーム」が世代を超えて愛される理由 デッキの組み方、試合運び…ＡＩ活用し練習するトッププレーヤー親子",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1995801",
+      "host": "okinawatimes.co.jp",
+      "source": "沖縄タイムス社",
+      "summary": "",
+      "publishedAt": "2026-12-24T04:00:01.000Z",
+      "image": "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg",
+      "categories": [
+        "deck"
       ],
       "series": [
         "tcg"
@@ -2258,12 +2136,12 @@
     {
       "id": "40d44249cb09",
       "title": "３０周年の「ポケモンカードゲーム」が世代を超えて愛される理由",
-      "url": "https://www.shimotsuke.co.jp/articles/-/1483901",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EQUo4dTAwZ19Od3AxeGNWUzkweVFaWnI3RGM0aXpSUEV3aE90VnNMdk1jM25nLWRfRXdOdE00akVKQWlrTHdvbk1PeWpmX2ltRlY1N0I4UXNQT3c?oc=5",
       "host": "shimotsuke.co.jp",
       "source": "下野新聞社",
       "summary": "",
       "publishedAt": "2026-12-24T04:00:01.000Z",
-      "image": "https://soon.ismcdn.jp/mwimgs/2/1/1200wm/img_21e8e89f5e54887c26c532d7953a009b18213.jpg",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -2277,13 +2155,13 @@
       "isNew": false
     },
     {
-      "id": "7cdf81fa1bb3",
-      "title": "シティリーグ2027 シーズン3 オープンリーグ",
-      "url": "https://players.pokemon-card.com/event/detail/1222462/1/19972/20270228/2048869",
+      "id": "1582e79f1fbb",
+      "title": "シティリーグ2027 シーズン2 オープンリーグ",
+      "url": "https://players.pokemon-card.com/event/detail/1170493/result",
       "host": "players.pokemon-card.com",
       "source": "ポケモンカードゲーム プレイヤーズクラブ",
       "summary": "",
-      "publishedAt": "2026-12-23T21:50:58.000Z",
+      "publishedAt": "2026-12-24T04:00:00.000Z",
       "image": "",
       "categories": [
         "event"
@@ -2294,27 +2172,6 @@
       "stores": [],
       "products": [],
       "isOfficial": true,
-      "isPR": false,
-      "isNew": false
-    },
-    {
-      "id": "b664028584d8",
-      "title": "「ポケモンカードゲーム AI Battle Challenge 頂上決戦」にて、Rist所属の小嵜耕平がチームで優勝",
-      "url": "https://373news.com/lifestyle/info/pr_times/detail/000000140.000023649.html",
-      "host": "373news.com",
-      "source": "南日本新聞",
-      "summary": "",
-      "publishedAt": "2026-12-23T21:45:00.000Z",
-      "image": "https://prtimes.jp/img/23649/140/resize/d23649-140-88e1ffd9a84722edfd3a-2.png",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "stores": [],
-      "products": [],
-      "isOfficial": false,
       "isPR": false,
       "isNew": false
     },
